@@ -1,0 +1,57 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.input {
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid var(--border, #ccc);
+  border-radius: 6px;
+}
+
+.input:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.fieldError {
+  font-size: 0.875rem;
+  color: var(--error, #b00);
+}
+
+.alert {
+  padding: 0.75rem 1rem;
+  background-color: var(--error-bg, #fee);
+  color: var(--error, #b00);
+  border-radius: 6px;
+}
+
+.button {
+  padding: 0.625rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: var(--primary, #0070f3);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

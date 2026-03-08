@@ -1,0 +1,28 @@
+.section {
+  padding: 1rem;
+  background-color: var(--success-bg, #e8f5e9);
+  border-radius: 8px;
+}
+
+.title {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 1rem;
+}
+
+.button {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  background-color: var(--surface, #eee);
+  color: var(--text, #333);
+  border: 1px solid var(--border, #ccc);
+  border-radius: 6px;
+  margin-top: 0.75rem;
+}
